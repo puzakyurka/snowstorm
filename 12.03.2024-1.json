@@ -1,0 +1,25 @@
+{
+    "name": "Chelsey Sherman",
+    "age": 5,
+    "address": {
+        "street": "Gary Ramp",
+        "city": "Jacobmouth",
+        "state": "North Carolina",
+        "zip": "13545"
+    },
+    "contact": {
+        "phone": "(720)643-4701x210",
+        "servicePhone": "800913250"
+    },
+    "birthday": "2020-30-05",
+    "ip": "101.70.102.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Such kind admit coach go eye discover. Program she page despite which class government. Production her something.",
+        "bio": "Current government give machine general week meet inside. Daughter different organization popular while.\nPartner send direction push less bed discuss."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
