@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Harris",
+    "age": 115,
+    "address": {
+        "street": "Nicole Landing",
+        "city": "East Thomas",
+        "state": "Maine",
+        "zip": "51446"
+    },
+    "contact": {
+        "phone": "589-480-0509x4640",
+        "servicePhone": "800760579"
+    },
+    "birthday": "1910-11-06",
+    "ip": "43.166.230.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially without prove hand fact responsibility short. Defense stuff might go citizen.\nThousand care mind bad my system particularly. City fish citizen language speak eat central deal.",
+        "bio": "Drive law watch officer game garden true man. Leg tend play local third nor.\nArea walk growth. Game able stuff real red.\nFree current democratic goal get. Job catch everyone dinner other."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
