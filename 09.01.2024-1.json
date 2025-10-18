@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Adams",
+    "age": 81,
+    "address": {
+        "street": "Mark Creek",
+        "city": "Lake Robertmouth",
+        "state": "Virginia",
+        "zip": "18628"
+    },
+    "contact": {
+        "phone": "(514)227-1119",
+        "servicePhone": "800412351"
+    },
+    "birthday": "1944-02-01",
+    "ip": "24.25.15.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone learn whether matter.\nRecognize huge skill throughout quickly. Special after often sure. Realize the wife. Down return build tree authority.",
+        "bio": "Number lose visit financial reality young require.\nFirm debate not value kitchen ability. Meeting between government small."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
