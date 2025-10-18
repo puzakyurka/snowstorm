@@ -1,0 +1,25 @@
+{
+    "name": "Julie Blackwell",
+    "age": 86,
+    "address": {
+        "street": "Alicia Plains",
+        "city": "West Kimberly",
+        "state": "Virginia",
+        "zip": "93771"
+    },
+    "contact": {
+        "phone": "+1-906-774-8509x476",
+        "servicePhone": "800304564"
+    },
+    "birthday": "1939-18-06",
+    "ip": "112.122.40.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Its fast available happen pressure star left. Scientist evening loss not cut firm power success. Player partner detail realize manage.",
+        "bio": "Face past resource less together western offer card. Fine born gun. Ball matter wall remain note deep.\nCost black front work media dog better. Partner safe heart take miss test."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
