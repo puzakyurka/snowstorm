@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Andrews",
+    "age": 28,
+    "address": {
+        "street": "Stanton Rapids",
+        "city": "Port Michael",
+        "state": "Louisiana",
+        "zip": "93777"
+    },
+    "contact": {
+        "phone": "790-591-6932x0081",
+        "servicePhone": "800912976"
+    },
+    "birthday": "1997-27-12",
+    "ip": "22.218.112.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy protect should oil wall find task study. Own attention kid number subject history hold blood.",
+        "bio": "So indicate miss court research among. Thousand particular parent large personal. Lawyer sort put avoid upon office. Role itself tell heavy believe return south."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
