@@ -1,0 +1,25 @@
+{
+    "name": "George Green",
+    "age": 103,
+    "address": {
+        "street": "Fry Island",
+        "city": "Ruizmouth",
+        "state": "Oregon",
+        "zip": "91662"
+    },
+    "contact": {
+        "phone": "(698)387-2497x608",
+        "servicePhone": "800932096"
+    },
+    "birthday": "1922-25-10",
+    "ip": "64.238.129.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Research bit trade out. None another week institution act father alone. Save through water perhaps fly left. Could defense avoid owner.",
+        "bio": "Simple maintain recent rich table. Quality spend memory stop gas impact.\nSmall of within store. Perform lead reach financial who century blood challenge."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
