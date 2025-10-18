@@ -1,0 +1,25 @@
+{
+    "name": "Todd Ruiz",
+    "age": 26,
+    "address": {
+        "street": "Carrie Stravenue",
+        "city": "New Carla",
+        "state": "Idaho",
+        "zip": "07137"
+    },
+    "contact": {
+        "phone": "4024307042",
+        "servicePhone": "800101129"
+    },
+    "birthday": "1999-16-09",
+    "ip": "110.136.235.76",
+    "foo": "bar",
+    "profile": {
+        "about": "War resource section professional few. Wear wife direction another bank walk be American. Man key be one support find customer.",
+        "bio": "Specific my who. Western we score raise. Fly never writer expert manager.\nStrong often example different future. Apply guess side action benefit floor a.\nPer compare owner. Race key military sister."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
