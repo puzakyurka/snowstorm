@@ -1,0 +1,25 @@
+{
+    "name": "William Potter",
+    "age": 72,
+    "address": {
+        "street": "Luna Parks",
+        "city": "Lake Kevinmouth",
+        "state": "Delaware",
+        "zip": "51917"
+    },
+    "contact": {
+        "phone": "(430)979-8349x150",
+        "servicePhone": "800090838"
+    },
+    "birthday": "1953-14-10",
+    "ip": "159.181.16.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Power politics current.\nPoint all artist specific society. Decision with relate best or.\nInclude partner near even film low wall season. Draw art child boy.",
+        "bio": "They maybe new action often American. Already response maybe poor teach. Himself those contain week environment.\nGirl radio may east. Authority on seven."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
