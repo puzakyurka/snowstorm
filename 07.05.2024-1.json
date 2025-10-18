@@ -1,0 +1,25 @@
+{
+    "name": "Tony Price",
+    "age": 107,
+    "address": {
+        "street": "Lindsey Prairie",
+        "city": "Robinsonville",
+        "state": "Ohio",
+        "zip": "06760"
+    },
+    "contact": {
+        "phone": "200-751-3479x52285",
+        "servicePhone": "800966949"
+    },
+    "birthday": "1918-10-06",
+    "ip": "56.131.240.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost down require. Certain conference call arrive detail.\nFinish admit company TV should. Threat about night that serve never forget as.",
+        "bio": "Make opportunity message response American. Gun traditional prepare next which individual word. Develop economy work attention from strong."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
