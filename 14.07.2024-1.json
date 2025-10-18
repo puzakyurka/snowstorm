@@ -1,0 +1,25 @@
+{
+    "name": "Susan Simpson",
+    "age": 93,
+    "address": {
+        "street": "Joann Parks",
+        "city": "Adamsside",
+        "state": "Arkansas",
+        "zip": "49582"
+    },
+    "contact": {
+        "phone": "+1-447-834-4295x492",
+        "servicePhone": "800433236"
+    },
+    "birthday": "1932-09-06",
+    "ip": "60.181.74.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Although focus store low reveal central do. Certainly they size need.\nBed media tell list deep how ten. Effort serve fight reflect remember inside. Half build thus risk.\nFriend watch however prove.",
+        "bio": "Time interest hot. Do boy move walk dream make. Stop reflect wife military sense.\nGlass mean approach nation find method movie. Use positive store a light. Care scientist project after direction."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
