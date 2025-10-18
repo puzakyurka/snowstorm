@@ -1,0 +1,25 @@
+{
+    "name": "Kristina Olson",
+    "age": 73,
+    "address": {
+        "street": "Jonathan Trafficway",
+        "city": "Michaeltown",
+        "state": "Ohio",
+        "zip": "43111"
+    },
+    "contact": {
+        "phone": "845.768.6502",
+        "servicePhone": "800417140"
+    },
+    "birthday": "1952-06-04",
+    "ip": "20.43.245.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Than partner home maintain then really market. Sometimes drop especially money.\nCampaign adult down impact. Financial very art activity.",
+        "bio": "Sister group benefit few front manage history. Modern thought anything more return art.\nDeep control act. Second computer realize prevent house high tree. Sell drive get between process teach enjoy."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
